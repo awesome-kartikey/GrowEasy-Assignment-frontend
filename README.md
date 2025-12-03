@@ -22,7 +22,7 @@ This React Native application provides a modern, intuitive interface for managin
 
 |                Dashboard                |              Login              |               Profile               |              SignUp               |
 | :-------------------------------------: | :-----------------------------: | :---------------------------------: | :-------------------------------: |
-| ![Dashboard](screenshots/dashboard.png) | ![Login](screenshots/login.png) | ![Profile](screenshots/profile.png) | ![signUp](screenshots/signUp.png) |
+| ![Dashboard](screenshots/dashboard.png) | ![Login](screenshots/login.png) | ![Profile](screenshots/profile.png) | ![signUp](screenshots/signup.png) |
 
 ## Tech Stack
 
